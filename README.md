@@ -446,4 +446,4 @@ Use tools like Postman Client to test the API:
 
 ## Author
 
-Rohit Gupta- Full-stack JavaScript development
+Rohit Gupta- Full-stack Developer
